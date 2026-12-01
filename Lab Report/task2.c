@@ -15,7 +15,7 @@ int main(void)
     if (units < 0) {
         printf("\n!!!  Invalid Inputs  !!!\n");
     } else if (units <= 100) {
-        bills = 5 * 100;
+        bills = 5 * units;
     } else if (units <= 200) {
         bills = (5 * 100) + 7 * (units - 100);
     } else if (units <= 300) {
