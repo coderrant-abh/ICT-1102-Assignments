@@ -6,7 +6,8 @@ int main(void)
     float units, bills = 0;
 
     printf("Enter consumer's name: ");
-    scanf(" %49[^\n]", name);
+    scanf(" %49[^\n]", name); 
+    // this gonna taking input untill user hit the '\n'; that's mean new line.
 
     printf("Enter consumed units: ");
     scanf("%f", &units);
